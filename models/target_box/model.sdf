@@ -1,0 +1,540 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+<model name="target_box">
+    <static>false</static>
+    <pose>2.5 2.5 0.225 0 0 0</pose>
+    <link name="link">
+        <gravity>false</gravity>
+        <inertial>
+            <mass>1.0</mass>
+            <inertia>
+                <ixx>0.034</ixx><ixy>0</ixy><ixz>0</ixz>
+                <iyy>0.034</iyy><iyz>0</iyz>
+                <izz>0.034</izz>
+            </inertia>
+        </inertial>
+        <collision name="collision">
+        <geometry>
+        <box>
+            <size>0.45 0.45 0.45</size>
+        </box>
+        </geometry>
+        </collision>
+    <visual name="cube_visual">
+        <geometry>
+        <box>
+            <size>0.45 0.45 0.45</size>
+        </box>
+        </geometry>
+        <material>
+        <ambient>0.7 0.7 0.7 1</ambient>
+        <diffuse>0.7 0.7 0.7 1</diffuse>
+        </material>
+    </visual>
+    
+    <visual name="marker_visual0">
+    <pose>-0.05 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual1">
+    <pose>-0.03 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual2">
+    <pose>-0.01 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual3">
+    <pose>0.01 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual4">
+    <pose>0.03 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual5">
+    <pose>0.05 0.25 0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual6">
+    <pose>-0.05 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual7">
+    <pose>-0.03 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual8">
+    <pose>-0.01 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual9">
+    <pose>0.01 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual10">
+    <pose>0.03 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual11">
+    <pose>0.05 0.25 0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual12">
+    <pose>-0.05 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual13">
+    <pose>-0.03 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual14">
+    <pose>-0.01 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual15">
+    <pose>0.01 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual16">
+    <pose>0.03 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual17">
+    <pose>0.05 0.25 0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual18">
+    <pose>-0.05 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual19">
+    <pose>-0.03 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual20">
+    <pose>-0.01 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual21">
+    <pose>0.01 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual22">
+    <pose>0.03 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual23">
+    <pose>0.05 0.25 -0.01 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual24">
+    <pose>-0.05 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual25">
+    <pose>-0.03 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual26">
+    <pose>-0.01 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual27">
+    <pose>0.01 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual28">
+    <pose>0.03 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual29">
+    <pose>0.05 0.25 -0.03 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual30">
+    <pose>-0.05 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual31">
+    <pose>-0.03 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual32">
+    <pose>-0.01 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual33">
+    <pose>0.01 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual34">
+    <pose>0.03 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+
+    <visual name="marker_visual35">
+    <pose>0.05 0.25 -0.05 0 0 0</pose>
+        <geometry>
+            <box>
+                <size>0.02 0.002 0.02</size>
+            </box>
+        </geometry>
+    <material>
+        <ambient>0 0 0 1</ambient>
+        <diffuse>0 0 0 1</diffuse>
+    </material>
+    </visual>
+
+</link>
+</model>
+</sdf>
